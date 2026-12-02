@@ -29,3 +29,22 @@
 
 <img src="tf4.png">
 
+### verify on linux box below commands 
+
+```
+[ec2-user@ip-172-31-37-72 ~]$ whoami
+ec2-user
+[ec2-user@ip-172-31-37-72 ~]$ terraform --version 
+Terraform v1.17.2
+on linux_amd64
+
+Your version of Terraform is out of date! The latest version
+is 1.17.3. You can update by downloading from https://developer.hashicorp.com/terraform/install
+
+[ec2-user@ip-172-31-37-72 ~]$ git --version 
+git version 2.50.1
+[ec2-user@ip-172-31-37-72 ~]$ aws --version 
+aws-cli/2.38.0 Python/3.9.25 Linux/6.18.62-127.179.amzn2023.x86_64 source/x86_64.amzn.2023
+[ec2-user@ip-172-31-37-72 ~]$ 
+
+```
