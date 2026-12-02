@@ -303,3 +303,20 @@ Destroy complete! Resources: 1 destroyed.
 
 <img src="tf6.png">
 
+### project structure in tf
+
+<img src="tf7.png">
+
+### terraform fmt operation 
+
+```
+ terraform fmt 
+aws_ec2.tf
+aws_s3.tf
+output.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ terraform fmt 
+aws_ec2.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+
+```
