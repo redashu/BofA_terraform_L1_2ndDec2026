@@ -341,3 +341,11 @@ terraform apply
 terraform output 
 
 ```
+
+### terraform commands
+
+```
+  65  terraform apply --auto-approve
+   66  terraform  destroy  --auto-approve
+   
+```
