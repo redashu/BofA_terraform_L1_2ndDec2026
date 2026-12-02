@@ -324,7 +324,9 @@ aws_ec2.tf
 ### checking ec2 isntances running in aws 
 
 ```
-aws ec2 describe-instances      --filters "Name=instance-state-nam
-e,Values=running"   --query "Reservations[].Instances[].[InstanceId,InstanceType,State.Name,PublicIpAddress]"   --output table
+aws ec2 describe-instances \
+  --filters "Name=instance-state-name,Values=running" \
+  --query "Reservations[].Instances[].[InstanceId,Tags[?Key=='Name'].Value | [0]]" \
+  --output table
 
 ```
