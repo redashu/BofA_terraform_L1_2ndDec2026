@@ -223,3 +223,83 @@ if you run "terraform apply" now.
 ===> terrform apply 
 
 ```
+
+### destroy resources deployed by tf
+
+```
+terraform  destroy 
+aws_s3_bucket.name: Refreshing state... [id=ashutoshh-bofa-terraform-bucket]
+
+Terraform used the selected providers to generate the following execution plan. Resource actions are indicated
+with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # aws_s3_bucket.name will be destroyed
+  - resource "aws_s3_bucket" "name" {
+      - arn                         = "arn:aws:s3:::ashutoshh-bofa-terraform-bucket" -> null
+      - bucket                      = "ashutoshh-bofa-terraform-bucket" -> null
+      - bucket_domain_name          = "ashutoshh-bofa-terraform-bucket.s3.amazonaws.com" -> null
+      - bucket_namespace            = "global" -> null
+      - bucket_region               = "us-east-2" -> null
+      - bucket_regional_domain_name = "ashutoshh-bofa-terraform-bucket.s3.us-east-2.amazonaws.com" -> null
+      - force_destroy               = false -> null
+      - hosted_zone_id              = "Z2O1EMRO9K5GLX" -> null
+      - id                          = "ashutoshh-bofa-terraform-bucket" -> null
+      - object_lock_enabled         = false -> null
+      - region                      = "us-east-2" -> null
+      - request_payer               = "BucketOwner" -> null
+      - tags                        = {} -> null
+      - tags_all                    = {} -> null
+        # (3 unchanged attributes hidden)
+
+      - grant {
+          - id          = "977524b74115af6970261872f3fe6d4cc88e7f1987ebba5a9cbd2c64a628b815" -> null
+          - permissions = [
+              - "FULL_CONTROL",
+            ] -> null
+          - type        = "CanonicalUser" -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - server_side_encryption_configuration {
+          - rule {
+              - bucket_key_enabled = false -> null
+
+              - apply_server_side_encryption_by_default {
+                  - sse_algorithm     = "AES256" -> null
+                    # (1 unchanged attribute hidden)
+                }
+            }
+        }
+
+      - versioning {
+          - enabled    = false -> null
+          - mfa_delete = false -> null
+        }
+    }
+
+Plan: 0 to add, 0 to change, 1 to destroy.
+
+Changes to Outputs:
+  - ashu-output = "Hello world from Terraform !" -> null
+
+Do you really want to destroy all resources?
+  Terraform will destroy all your managed infrastructure, as shown above.
+  There is no undo. Only 'yes' will be accepted to confirm.
+
+  Enter a value: yes
+
+aws_s3_bucket.name: Destroying... [id=ashutoshh-bofa-terraform-bucket]
+aws_s3_bucket.name: Destruction complete after 1s
+
+Destroy complete! Resources: 1 destroyed.
+
+```
+
+
+### terraform so far
+
+<img src="tf6.png">
+
