@@ -4,3 +4,6 @@
 
 <img src="time.png">
 
+### Lab connection options 
+
+<img src="lab.png">
