@@ -330,3 +330,14 @@ aws ec2 describe-instances \
   --output table
 
 ```
+
+### after changing output file 
+
+```
+terraform apply 
+
+==> to just see output section 
+
+terraform output 
+
+```
