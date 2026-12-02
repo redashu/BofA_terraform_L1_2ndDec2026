@@ -7,3 +7,9 @@
 ### Lab connection options 
 
 <img src="lab.png">
+
+### aws login console 
+
+```
+https://delvexdrive.signin.aws.amazon.com/console
+```
