@@ -6,3 +6,7 @@
 
 [click](https://registry.terraform.io/providers/hashicorp/aws/6.74.0)
 
+### Installing terraform in any OS env 
+
+[click](https://developer.hashicorp.com/terraform/install)
+

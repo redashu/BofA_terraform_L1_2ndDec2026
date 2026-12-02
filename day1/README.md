@@ -48,3 +48,26 @@ aws-cli/2.38.0 Python/3.9.25 Linux/6.18.62-127.179.amzn2023.x86_64 source/x86_64
 [ec2-user@ip-172-31-37-72 ~]$ 
 
 ```
+
+### vscode terminal -- creating directory 
+
+```
+mkdir  ashu-terraform-codes
+```
+
+### terraform system needs auth to aws cloud account with proper permission 
+
+<img src="tf5.png">
+
+### -- creating aws connection from terraform machine using aws cli 
+
+```
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ aws  configure 
+
+Tip: You can deliver temporary credentials to the AWS CLI using your AWS Console session by running the command 'aws login'.
+
+AWS Access Key ID [None]: 8787878ZZ
+AWS Secret Access Key [None]: dgdfgdfgh46554654
+Default region name [None]: us-east-2
+
+```
