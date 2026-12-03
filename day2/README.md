@@ -192,3 +192,8 @@ Terraform used the selected providers to generate the following execution plan. 
   - destroy
 
 ```
+
+### aws terraform -- security group + rules creation 
+
+<img src="sec1.png">
+
