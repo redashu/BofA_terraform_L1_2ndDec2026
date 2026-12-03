@@ -81,4 +81,14 @@ more-details-s3 = {
 }
 
 ```
+### variable concept in HCL / terraform 
 
+<img src="var1.png">
+
+```
+34  terraform  plan 
+  135  terraform  plan  -var-file=ashu-ec2.tfvars 
+  136  terraform  plan  -var-file=ashu-ec2.tfvars  -var vm_size="t2.nano"
+  137  history 
+  138  terraform  plan  -var-file=ashu-ec2.tfvars 
+```
