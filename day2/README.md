@@ -49,3 +49,20 @@ day2/
 └── s3.tf
 
 ```
+
+### day2 folder 
+
+```
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cd  day2/
+[ec2-user@ip-172-31-37-72 day2]$ terraform  init 
+Initializing the backend...
+
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching "6.74.0"...
+- Installing hashicorp/aws v6.74.0...
+
+===>
+
+```
