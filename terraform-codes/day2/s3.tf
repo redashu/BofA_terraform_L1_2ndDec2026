@@ -15,3 +15,17 @@ resource "aws_s3_object" "create_folder" {
 
   
 }
+
+
+# uploading some data to folder 
+
+resource "aws_s3_object" "uploading_data" {
+  bucket = data.aws_s3_bucket.existing.id
+  key    = "ashu-data/ashu.txt" # name of folder
+  source = "ashu.txt"
+  etag = filemd5("ashu.txt")
+  content_type = "text/plain"
+  region = data.aws_s3_bucket.existing.region
+
+  
+}
