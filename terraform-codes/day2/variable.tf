@@ -13,3 +13,4 @@ variable "vm_name" {}
 variable "vm_key_name" {
   
 }
+variable "vpc_info" {}

@@ -92,3 +92,9 @@ more-details-s3 = {
   137  history 
   138  terraform  plan  -var-file=ashu-ec2.tfvars 
 ```
+
+### implementing vpc , ec2 and s3 project 
+
+<img src="vpc.png">
+
+
