@@ -15,3 +15,14 @@ resource "aws_subnet" "main" {
     Name = var.vpc_subnet_name
   }
 }
+
+# creating security group 
+resource "aws_security_group" "allow_tls" {
+  name        = "${var.vpc_subnet_name}-security-group"
+  description = "Allow TLS inbound traffic and all outbound traffic"
+  vpc_id      = data.aws_vpc.existing.id
+
+  tags = {
+    Name = "${var.vpc_subnet_name}-security-group"
+  }
+}
