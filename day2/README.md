@@ -197,3 +197,13 @@ Terraform used the selected providers to generate the following execution plan. 
 
 <img src="sec1.png">
 
+```
+  177  terraform apply ashu-vpc-ec-plan
+  178  terraform plan  -out ashu-vpc-ec-plan
+  179  terraform apply ashu-vpc-ec-plan
+  180  terraform output
+  181  histro
+  182  history 
+  183  terraform destroy 
+
+  ```
