@@ -65,4 +65,19 @@ Initializing provider plugins...
 
 ===>
 
+
+c2-user@ip-172-31-37-72 day2]$ terraform output 
+bucket-details = "ashutoshh-tf-test-bucket"
+more-details-s3 = {
+  "my_bucket_name" = "ashutoshh-tf-test-bucket"
+  "my_bucket_region" = "ap-south-1"
+}
+[ec2-user@ip-172-31-37-72 day2]$ terraform output   bucket-details
+"ashutoshh-tf-test-bucket"
+[ec2-user@ip-172-31-37-72 day2]$ terraform output   more-details-s3
+{
+  "my_bucket_name" = "ashutoshh-tf-test-bucket"
+  "my_bucket_region" = "ap-south-1"
+}
+
 ```
