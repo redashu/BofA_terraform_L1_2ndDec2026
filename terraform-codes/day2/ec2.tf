@@ -5,6 +5,7 @@ resource "aws_instance" "example" {
     instance_type = var.vm_size
     key_name = var.vm_key_name
     subnet_id = aws_subnet.main.id # using my subnet
+    vpc_security_group_ids = [  aws_security_group.allow_tls.id ] # added my security gr
     tags = {
       "Name" = var.vm_name
     }
