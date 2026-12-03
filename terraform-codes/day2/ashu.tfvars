@@ -3,3 +3,6 @@ vm_key_name = "ashu-datadog"
 vm_name = "ashu-day2-vm"
 vm_size = "t2.nano"
 vpc_info = "vpc-0fc2423d09f6affec"
+vpc_subnet_range = "172.31.49.128/28"
+vpc_subnet_name = "ashu-subnet"
+vpc_public_ip = true

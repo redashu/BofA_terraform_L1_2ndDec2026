@@ -6,11 +6,13 @@ variable "cloud_region" {
   
 }
 variable "os_image" {}
-variable "vm_size" {
-  
-}
+variable "vm_size" {}
 variable "vm_name" {}
-variable "vm_key_name" {
-  
-}
+variable "vm_key_name" {}
 variable "vpc_info" {}
+variable "vpc_subnet_range" {}
+variable "vpc_subnet_name" {}
+variable "vpc_public_ip" {
+    type = bool
+   
+}
