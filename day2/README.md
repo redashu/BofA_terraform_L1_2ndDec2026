@@ -171,3 +171,24 @@ aws_s3_object.uploading_data
 aws_subnet.main
 
 ```
+
+### updates
+
+```
+terraform  state list
+data.aws_s3_bucket.existing
+data.aws_vpc.existing
+aws_instance.example
+aws_s3_object.create_folder
+aws_s3_object.uploading_data
+aws_subnet.main
+[ec2-user@ip-172-31-37-72 day2]$ terraform  destroy -target aws_instance.example 
+data.aws_vpc.existing: Reading...
+data.aws_vpc.existing: Read complete after 1s [id=vpc-0fc2423d09f6affec]
+aws_subnet.main: Refreshing state... [id=subnet-0b0901165ae9b44c7]
+aws_instance.example: Refreshing state... [id=i-0f002fd4abeb0b518]
+
+Terraform used the selected providers to generate the following execution plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+```
