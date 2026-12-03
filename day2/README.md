@@ -1,1 +1,51 @@
 # BofA_terraform_L1_2ndDec2026
+
+### Revision of terraform Cli 
+
+<img src="rev1.png">
+
+### Understanding data keyword in HCL 
+
+<img src="tf1.png">
+
+### cleanup & rearrange 
+
+```
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+aws_ec2.tf  aws_s3.tf  output.tf  providers.tf  terraform.tfstate  terraform.tfstate.backup
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ mkdir  day1
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ mkdir day2
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+aws_ec2.tf  aws_s3.tf  day1  day2  output.tf  providers.tf  terraform.tfstate  terraform.tfstate.backup
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ mv  *.tf day1/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2  terraform.tfstate  terraform.tfstate.backup
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ rm terraform.tfstate*
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+```
+
+### crating files 
+
+```
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls day2/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ touch  day2/provider.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ touch  day2/{output.tf,main.tf,s3.tf,ec2.tf}
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ tree day2
+bash: tree: command not found
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls day2
+ec2.tf  main.tf  output.tf  provider.tf  s3.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ tree day2/
+day2/
+├── ec2.tf
+├── main.tf
+├── output.tf
+├── provider.tf
+└── s3.tf
+
+```

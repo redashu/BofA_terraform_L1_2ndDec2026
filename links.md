@@ -10,3 +10,7 @@
 
 [click](https://developer.hashicorp.com/terraform/install)
 
+### terraform aws docs link 
+
+[here_you_go](https://registry.terraform.io/providers/hashicorp/aws/latest)
+
