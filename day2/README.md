@@ -129,3 +129,45 @@ Student	cidr_block value
 25	172.31.49.128/28
 
 ```
+
+### apply 
+
+```
+terraform apply 
+
+Do you want to perform these actions?
+  Terraform will perform the actions described above.
+  Only 'yes' will be accepted to approve.
+
+  Enter a value: yes
+
+aws_subnet.main: Creating...
+aws_s3_object.uploading_data: Creating...
+aws_s3_object.create_folder: Creating...
+aws_s3_object.create_folder: Creation complete after 1s [id=ashutoshh-tf-test-bucket/ashu-data/]
+aws_s3_object.uploading_data: Creation complete after 1s [id=ashutoshh-tf-test-bucket/ashu-data/ashu.txt]
+aws_subnet.main: Still creating... [00m10s elapsed]
+aws_subnet.main: Creation complete after 11s [id=subnet-0b0901165ae9b44c7]
+aws_instance.example: Creating...
+aws_instance.example: Still creating... [00m10s elapsed]
+aws_instance.example: Creation complete after 12s [id=i-0f002fd4abeb0b518]
+
+Apply complete! Resources: 4 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket-details = "ashutoshh-tf-test-bucket"
+more-details-s3 = {
+  "my_bucket_name" = "ashutoshh-tf-test-bucket"
+  "my_bucket_region" = "ap-south-1"
+}
+[ec2-user@ip-172-31-37-72 day2]$ 
+[ec2-user@ip-172-31-37-72 day2]$ terraform  state list
+data.aws_s3_bucket.existing
+data.aws_vpc.existing
+aws_instance.example
+aws_s3_object.create_folder
+aws_s3_object.uploading_data
+aws_subnet.main
+
+```
