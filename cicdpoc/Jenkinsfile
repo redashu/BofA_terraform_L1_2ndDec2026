@@ -1,0 +1,80 @@
+
+pipeline {
+    agent any
+
+    triggers {
+        githubPush()
+    }
+
+    options {
+        timestamps()
+        disableConcurrentBuilds()
+    }
+
+    
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+                echo 'GitHub repository checked out'
+            }
+        }
+
+        stage('Terraform Init') {
+            steps {
+                dir('cicdpoc') {
+                    sh 'terraform init -input=false'
+                }
+            }
+        }
+
+        stage('Terraform Format') {
+            steps {
+                dir('cicdpoc') {
+                    sh 'terraform fmt -check'
+                }
+            }
+        }
+
+        stage('Terraform Validate') {
+            steps {
+                dir('cicdpoc') {
+                    sh 'terraform validate'
+                }
+            }
+        }
+
+        stage('Terraform Plan') {
+            steps {
+                dir('cicdpoc') {
+                    sh 'terraform plan -input=false -out=tfplan'
+                }
+            }
+        }
+
+        stage('Approval') {
+            steps {
+                input message: 'Review the Terraform plan. Proceed with AWS infrastructure changes?',
+                      ok: 'Apply Terraform'
+            }
+        }
+
+        stage('Terraform Apply') {
+            steps {
+                dir('cicdpoc') {
+                    sh 'terraform apply -input=false -auto-approve tfplan'
+                }
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Terraform pipeline completed successfully!'
+        }
+        failure {
+            echo 'Terraform pipeline failed. Check the Jenkins console output.'
+        }
+    }
+}
