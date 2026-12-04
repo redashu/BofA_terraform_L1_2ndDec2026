@@ -182,3 +182,11 @@ terraform apply -refresh-only
 ### provisioner type 
 
 <img src="tfp2.png">
+
+### implement remote-exec provisioner 
+
+```
+terraform  destroy  -target aws_instance.example 
+terraform plan
+terraform apply --auto-approve
+```

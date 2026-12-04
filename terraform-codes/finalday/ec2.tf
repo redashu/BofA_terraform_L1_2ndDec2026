@@ -19,14 +19,32 @@ resource "local_file" "ashu_file" {
 
 # creating ec2 machine 
 
+r# creating ec2 machine 
+
 resource "aws_instance" "example" {
     ami = var.os_image
     instance_type = var.vm_size
-    key_name = var.aws_key_name
+    key_name = var.aws_key_name # change to new key
     subnet_id = aws_subnet.main.id # using my subnet
     vpc_security_group_ids = [  aws_security_group.allow_tls.id ] # added my security gr
     tags = {
       "Name" = var.vm_name
+    }
+    # provisioner 
+    provisioner "remote-exec" {
+      inline = [ 
+        "sudo dnf install httpd -y",
+        "sudo systemctl enable --now httpd"
+       ]
+      
+    }
+    # defining connection 
+    connection {
+      type = "ssh"
+      user = "ec2-user"
+      host = self.public_ip
+      timeout = "3m"
+      private_key = file("${path.module}/${var.aws_key_name}.pem")
     }
   
 }
