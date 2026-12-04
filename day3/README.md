@@ -25,3 +25,23 @@ Destroy complete! Resources: 0 destroyed.
 
 
 ```
+
+### copy previous day code
+
+```
+ cd ..
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ mkdir  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls day2/
+ashu-vpc-ec-plan  ec2.tf   output.tf    s3.tf              terraform.tfstate.backup  variables.tf
+ashu.txt          main.tf  provider.tf  terraform.tfstate  terraform.tfvars          vpc_implement.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cp day2/*.tf  finalday/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cp day2/terraform.tfvars  finalday/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+
+```
