@@ -22,7 +22,7 @@ resource "local_file" "ashu_file" {
 resource "aws_instance" "example" {
     ami = var.os_image
     instance_type = var.vm_size
-    key_name = var.vm_key_name
+    key_name = var.aws_key_name
     subnet_id = aws_subnet.main.id # using my subnet
     vpc_security_group_ids = [  aws_security_group.allow_tls.id ] # added my security gr
     tags = {
