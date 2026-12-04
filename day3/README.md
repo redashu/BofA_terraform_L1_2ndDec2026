@@ -195,3 +195,79 @@ terraform apply --auto-approve
 
 <img src="cicd.png">
 
+### creating repo and clone 
+
+```
+ cd  ..
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ git  clone https://github.com/redashu/bofa_terraform_testdec2026.git
+Cloning into 'bofa_terraform_testdec2026'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+bofa_terraform_testdec2026  day1  day2  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+
+====>
+
+
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+bofa_terraform_testdec2026  day1  day2  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls  finalday/
+ec2.tf  main.tf  output.tf  provider.tf  terraform.tfstate  terraform.tfstate.backup  terraform.tfvars  variables.tf  vpc_implement.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cp  finalday/*.tf   bofa_terraform_testdec2026/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cp  finalday/terraform.tfvars   bofa_terraform_testdec2026/
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+
+
+```
+
+### push code 
+
+```
+ ls
+bofa_terraform_testdec2026  day1  day2  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cd  bofa_terraform_testdec2026/
+[ec2-user@ip-172-31-37-72 bofa_terraform_testdec2026]$ ls
+README.md  ec2.tf  main.tf  output.tf  provider.tf  terraform.tfvars  variables.tf  vpc_implement.tf
+[ec2-user@ip-172-31-37-72 bofa_terraform_testdec2026]$ git add .
+[ec2-user@ip-172-31-37-72 bofa_terraform_testdec2026]$ git commit  -m "code updates"
+[master fd0c1e6] code updates
+ Committer: EC2 Default User <ec2-user@ip-172-31-37-72.ec2.internal>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 7 files changed, 166 insertions(+)
+ create mode 100644 ec2.tf
+ create mode 100644 main.tf
+ create mode 100644 output.tf
+ create mode 100644 provider.tf
+ create mode 100644 terraform.tfvars
+ create mode 100644 variables.tf
+ create mode 100644 vpc_implement.tf
+[ec2-user@ip-172-31-37-72 bofa_terraform_testdec2026]$ git push 
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (9/9), 2.20 KiB | 2.20 MiB/s, done.
+Total 9 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+
+```
+
