@@ -175,3 +175,10 @@ terraform apply -refresh-only
 
 <img src="tfp.png">
 
+### more details about terraform  connection / provisioners
+
+<img src="tfp1.png">
+
+### provisioner type 
+
+<img src="tfp2.png">
