@@ -271,3 +271,27 @@ Total 9 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
 
 ```
 
+
+### Modules in terraform 
+
+<img src="mod.png">
+
+### module calling 
+
+```
+module "s3_bucket" {
+  source = "terraform-aws-modules/s3-bucket/aws"
+
+  bucket = "ashutoshh-s3-bucket-bofa"
+  acl    = "private"
+
+  control_object_ownership = true
+  object_ownership         = "ObjectWriter"
+
+  versioning = {
+    enabled = true
+  }
+}
+
+
+```
