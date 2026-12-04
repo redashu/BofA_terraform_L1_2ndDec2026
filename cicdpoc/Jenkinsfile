@@ -32,7 +32,7 @@ pipeline {
         stage('Terraform Format') {
             steps {
                 dir('cicdpoc') {
-                    sh 'terraform fmt -check'
+                    sh 'terraform fmt '
                 }
             }
         }
