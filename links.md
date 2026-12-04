@@ -14,3 +14,7 @@
 
 [here_you_go](https://registry.terraform.io/providers/hashicorp/aws/latest)
 
+### extra terraform knowledge rpeo 
+
+[repo](https://github.com/redashu/terraform-everything.git)
+
