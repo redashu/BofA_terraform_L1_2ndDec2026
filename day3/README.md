@@ -45,3 +45,23 @@ ashu.txt          main.tf  provider.tf  terraform.tfstate  terraform.tfvars     
 
 
 ```
+
+### clean and fix 
+
+```
+ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ cd  day2/
+[ec2-user@ip-172-31-37-72 day2]$ terraform destroy  --auto-approve
+
+No changes. No objects need to be destroyed.
+
+Either you have not created any objects yet or the existing objects were already deleted outside of Terraform.
+
+Destroy complete! Resources: 0 destroyed.
+[ec2-user@ip-172-31-37-72 day2]$ cd ..
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls
+day1  day2  finalday
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ ls finalday/
+ec2.tf  main.tf  output.tf  provider.tf  terraform.tfvars  variables.tf  vpc_implement.tf
+[ec2-user@ip-172-31-37-72 ashu-terraform-codes]$ 
+
+```
