@@ -190,3 +190,8 @@ terraform  destroy  -target aws_instance.example
 terraform plan
 terraform apply --auto-approve
 ```
+
+### Understnading the prod way to run terraform codes using scm + cicd
+
+<img src="cicd.png">
+
