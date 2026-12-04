@@ -62,4 +62,23 @@ resource "aws_instance" "example" {
   depends_on = [
     local_file.private_key
   ]
+   # SSH connection configuration
+  connection {
+    type        = "ssh"
+    user        = "ec2-user"
+    private_key = file("~/.ssh/${var.vm_key_name}.pem")
+    host        = self.public_ip
+    timeout     = "5m"
+  }
+
+  # Execute commands on EC2
+  provisioner "remote-exec" {
+    inline = [
+      "sudo dnf install -y httpd",
+      "sudo systemctl enable httpd",
+      "sudo systemctl start httpd"
+     
+    ]
+  }
+
 }
